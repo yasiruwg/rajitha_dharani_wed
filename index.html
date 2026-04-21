@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rajitha ❤️ Dharani HomeComing Ceremony</title>
+  <script type="module" src="https://unpkg.com/@google/model-viewer/dist/model-viewer.min.js"></script>
+  <style>
+    html, body {
+      font-family: 'Arial', sans-serif;
+      margin: 0;
+      padding: 0;
+      text-align: center;
+      background: #fffaf7;
+      color: #333;
+    }
+
+    header {
+      background: #d9a7c7;
+      background: linear-gradient(to right, #fffcdc, #d9a7c7);
+      padding: 50px 20px;
+    }
+
+    header h1 {
+      font-size: 2.5rem;
+      display: inline-flex;
+      margin: 0;
+    }
+
+    header p {
+      font-size: 1.2rem;
+    }
+
+    .countdown {
+      font-size: 2rem;
+      margin: 30px 0;
+      font-weight: bold;
+    }
+
+    section {
+      padding: 40px 20px;
+    }
+
+    .map {
+      width: 100%;
+      max-width: 600px;
+      height: 300px;
+      margin: auto;
+    }
+
+    footer {
+      background: #f2f2f2;
+      padding: 20px;
+      font-size: 0.9rem;
+    }
+
+    /* Responsive */
+    @media (max-width: 600px) {
+      header h1 { font-size: 2rem; }
+      .countdown { font-size: 1.5rem; }
+    }
+
+    model-viewer {
+      width: 50px;
+      height: 50px;
+      margin-left: 20px;
+      margin-right: 20px;
+      vertical-align: center;
+      pointer-events: none; /* disable user interaction */
+      animation: heartFloat 4s ease-in-out infinite;
+    }
+
+    /* Keyframes for animations */
+    @keyframes slowFloat {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-10px); }
+    }
+
+    @keyframes heartFloat {
+      0%, 100% {
+        transform: scale(1) translateY(0);
+      }
+      25% {
+        transform: scale(1.1) translateY(0);
+      }
+      50% {
+        transform: scale(0.9) translateY(0);
+      }
+      75% {
+        transform: scale(1.05) translateY(0);
+      }
+    }
+
+    /* falling hearts */
+    .heart {
+      position: fixed; /* use fixed instead of absolute */
+      top: 0;
+      color: #ff4b6e;
+      font-size: 20px;
+      animation: fall linear forwards;
+      opacity: 0.8;
+      user-select: none;
+      pointer-events: none;
+      z-index: 9999;
+    }
+
+    @keyframes fall {
+      0% {
+        transform: translateY(-5vh) rotate(0deg);
+        opacity: 1;
+      }
+      100% {
+        transform: translateY(105vh) rotate(360deg);
+        opacity: 0;
+      }
+    }
+    
+  </style>
+
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+</head>
+<body>
+
+  <script>
+    // Create hearts continuously
+    function createHeart() {
+      const heart = document.createElement("div");
+      heart.classList.add("heart");
+      heart.textContent = Math.random()>0.5 ? "❤️" : "💛"; // You can change to ❤️ or 💕
+      document.body.appendChild(heart);
+
+      // Random horizontal position
+      heart.style.left = Math.random() * 100 + "vw";
+
+      // Random size
+      heart.style.fontSize = Math.random() * 20 + 10 + "px";
+
+      // Random duration for fall speed
+      const duration = Math.random() * 3 + 6;
+      heart.style.animationDuration = duration + "s";
+
+      // Remove heart after it falls
+      setTimeout(() => {
+        heart.remove();
+      }, duration * 1000);
+    }
+
+    // Generate hearts continuously
+    setInterval(createHeart, 200);
+  </script>
+
+  <header>
+    <h1 style="font-family: 'Great Vibes', cursive; font-size: 50px;">
+    Rajitha 
+    <model-viewer src="objects/heart.glb"
+                  alt="3D heart"
+                  auto-rotate
+                  rotation-per-second="90deg"
+                  disable-zoom
+                  disable-pan
+                  disable-tap>
+    </model-viewer>
+     Dharani
+  </h1>
+    <h2 style="font-family: 'Helvetica', cursive; color: #646464; opacity: 0.8;"> OUR HOMECOMING CEREMONY</h2>
+     <img src="images/couple.png" alt="Rajitha & Partner" style="max-width:100%; height:auto; border-radius:10px;">
+
+     <section style="text-align:center; font-family:'Helvetica', sans-serif; margin:10px 0;">
+        <div style="display:flex; align-items:center; justify-content:center; gap:10px;">
+            <hr style="flex:1; border:none; border-top:1px solid #000;">
+              <div style="text-align:center;">
+                  <div style="font-size:0.9rem; letter-spacing:1px;">SATURDAY</div>
+                  <div style="font-size:2.5rem; font-weight:bold; margin:5px 0;">06</div>
+                  <div style="font-size:1rem; letter-spacing:1px;">JUNE</div>
+                  <div style="font-size:0.9rem; margin-top:5px;">AT 6.30 P.M ONWARDS</div>
+              </div>
+            <hr style="flex:1; border:none; border-top:1px solid #000;">
+        </div>
+    </section>
+
+    <section style="text-align:center; font-family:'Helvetica', sans-serif; margin:10px 0;">
+      <div>
+        <div style="display:flex; align-items:center; justify-content:center; gap:10px;">
+          <i class="fas fa-map-marker-alt" style="color: #FF4B4B; font-size: 30px;"></i>
+          <h2 style="margin:0;">Senuri Grand Castello Hotel, Divulapitiya</h2>
+        </div>
+        <h3 style="margin:4px 0 0 30px; font-size:1.2rem; color: #64003f;" > </h3>
+      </div>
+    </section>
+<hr style="flex:1; border:none; border-top:8px solid #515151; opacity: 0.2;">
+    <!-- <p>on <strong style="font-family: 'Helvetica', cursive; color: #000000; opacity: 0.8; font-size: 2rem;">June 06, 2026</strong></p> -->
+    <div class="countdown" id="countdown"></div>
+  </header>
+
+  <!--Add to Google Calender-->
+  <section>
+  <h2>Save the Date</h2>
+  <!-- <a href="https://calendar.google.com/calendar/render?action=TEMPLATE
+      &text=HomeComing+of+Rajitha+%26+Dharani
+      &dates=20251212T033000Z/20251212T093000Z
+      &details=Join+us+to+celebrate+our+HomeComing+Ceremony%21
+      &location= %2C+Senuri+Grand+Castello+Hotel%2C+Divulapitiya"
+     target="_blank" 
+     style="display:inline-block; padding:12px 20px; background:#00667d; color:#ffffff; text-decoration:none; border-radius:8px; font-weight:bold;">
+    📅 Add to Google Calendar
+  </a> -->
+  <a href="#" id="addToCalendar" 
+    style="display:inline-block; padding:12px 20px; background:#00667d; color:#ffffff; text-decoration:none; border-radius:8px; font-weight:bold;">
+    📅 Add to Google Calendar
+  </a>
+  <script>
+    document.getElementById("addToCalendar").addEventListener("click", function() {
+        // 1. Open Google Calendar link
+        window.open("https://calendar.google.com/calendar/render?action=TEMPLATE&text=HomeComing+of+Rajitha+%26+Dharani&dates=20251212T033000Z/20251212T093000Z&details=Join+us+to+celebrate+our+HomeComing+Ceremony%21&location= %2C+Senuri+Grand+Castello+Hotel%2C+Divulapitiya", "_blank");
+
+        // 2. Trigger ICS download
+        const link = document.createElement("a");
+        link.href = "wedding.ics";
+        link.download = "wedding.ics";
+        document.body.appendChild(link);
+        link.click();
+        document.body.removeChild(link);
+    });
+  </script>
+</section>
+
+<hr style="flex:1; border:none; border-top:8px solid #515151; opacity: 0.2;">
+
+  <!-- Google Map-->
+  <section>
+    <h2>Location</h2>
+    <div class="map">
+      <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3958.1258455555785!2d80.00712899999999!3d7.226483999999998!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3ae2e409bfd039c9%3A0xa0cded7b8d9ad353!2sSenuri%20Grand%20Castello!5e0!3m2!1sen!2slk!4v1776803871655!5m2!1sen!2slk" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+    </div>
+  </section>
+
+  <hr style="flex:1; border:none; border-top:8px solid #515151; opacity: 0.2;">
+  <!-- Contact-->
+  <section>
+    <h2>Contact</h2>
+    <h3>
+      <i class="fab fa-whatsapp" style="color: #25D366;"></i>
+      Rajitha : 
+      <a href="https://wa.me/94764793555" target="_blank" style="text-decoration: none; color: inherit;">
+        +94 76 479 3555
+      </a>
+    </h3>
+    </section>
+  
+
+  <footer>
+    <p>With love ❤️, Rajitha & Dharani</p>
+  </footer>
+
+  <script>
+    // Countdown Timer
+    const weddingDate = new Date("June 06, 2026 16:00:00").getTime();
+
+    const timer = setInterval(function() {
+      const now = new Date().getTime();
+      const distance = weddingDate - now;
+
+      const days = Math.floor(distance / (1000 * 60 * 60 * 24));
+      const hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+      const minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+
+      document.getElementById("countdown").innerHTML = `
+        <div><strong style="font-family: 'Helvetica', cursive; color: #646464; opacity: 0.8; font-size: 3rem;">${days}</strong> days</div>
+        <div><strong style="font-family: 'Helvetica', cursive; color: #646464; opacity: 0.8; font-size: 3rem;">${hours}</strong> hours</div>
+        <div><strong style="font-family: 'Helvetica', cursive; color: #646464; opacity: 0.8; font-size: 3rem;">${minutes}</strong> minutes</div>
+        <div><h2 style="font-family: 'Helvetica', cursive; color: #00064a; opacity: 0.6; font-size: 1.8rem;">💞 Until the Big Day 💞</h2></div>
+      `;
+
+      if (distance < 0) {
+        clearInterval(timer);
+        document.getElementById("countdown").innerHTML = "";
+      }
+    }, 1000);
+  </script>
+</body>
+</html>

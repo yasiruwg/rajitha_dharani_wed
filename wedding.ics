@@ -1,0 +1,32 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Rajitha & Dharani Wedding//EN
+BEGIN:VEVENT
+UID:rajitha-wedding-2026@example.com
+DTSTAMP:20250924T000000Z
+DTSTART:20260606T183000Z
+DTEND:20260606T183000Z
+SUMMARY:Wedding of Rajitha & Dharani
+DESCRIPTION:Join us to celebrate Rajitha & Dharani wedding!
+LOCATION:Red Diamond Ballroom, Solis Hotel, Matara
+
+BEGIN:VALARM
+TRIGGER:-P7D
+DESCRIPTION:Rajitha & Dharani's Wedding in 1 week!
+ACTION:DISPLAY
+END:VALARM
+
+BEGIN:VALARM
+TRIGGER:-P2D
+DESCRIPTION:Rajitha & Dharani's Wedding in 2 days!
+ACTION:DISPLAY
+END:VALARM
+
+BEGIN:VALARM
+TRIGGER:-P1D
+DESCRIPTION:Rajitha & Dharani's Wedding tomorrow!
+ACTION:DISPLAY
+END:VALARM
+
+END:VEVENT
+END:VCALENDAR
